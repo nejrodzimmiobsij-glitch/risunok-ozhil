@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Рисунок ребёнка ожил — MultiplAI School</title>
+<meta name="description" content="Два промпта: превратить детский рисунок в человека и оживить его.">
+<meta property="og:title" content="Рисунок ребёнка ожил">
+<meta property="og:description" content="Два промпта от MultiplAI School: для картинки и для видео">
+<meta property="og:image" content="https://nejrodzimmiobsij-glitch.github.io/risunok-ozhil/og.jpg">
+<meta property="og:url" content="https://nejrodzimmiobsij-glitch.github.io/risunok-ozhil/">
+<meta name="theme-color" content="#0068d6">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%2318163D'/%3E%3Cpath fill='%23fff' d='M42 46h16v8H42z'/%3E%3Ccircle cx='28' cy='50' r='16' fill='none' stroke='%23fff' stroke-width='7'/%3E%3Ccircle cx='72' cy='50' r='16' fill='%237FE6EE' stroke='%23fff' stroke-width='7'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--ink:#18163d;--blue:#0068d6;--pink:#d9145c;--teal:#0f7f7c;--sun:#ffd23f}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#fff url(karakuli.svg);color:var(--ink);font:500 17px/1.6 Montserrat,system-ui,sans-serif;overflow-x:clip}
+.logo{display:block;height:44px;width:auto;margin:0 auto 22px;background:var(--blue);border-radius:12px;box-shadow:0 0 0 8px var(--blue)}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px}
+.top{background:url(karakuli-sboku.svg) no-repeat calc(50% - 460px) -8px,var(--blue) url(karakuli-sboku.svg) no-repeat calc(50% + 460px) -8px;color:#fff;padding:26px 0 44px;text-align:center}
+h1{font-weight:800;font-size:clamp(34px,7vw,58px);line-height:1.05;margin:0 0 26px;text-wrap:balance}
+h1 b{font-weight:800;background:var(--blue);display:inline-block;padding:.08em .3em;border-radius:.3em}
+h1 span{color:var(--sun)}
+.pair{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3.3fr);align-items:end;gap:18px;max-width:520px;margin:0 auto}
+.pair img{display:block;width:100%;height:auto;border:7px solid #fff;border-radius:6px}
+.left{align-self:stretch;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:14px}
+.arrow{display:block;width:78%;max-width:150px;overflow:visible;fill:none;stroke:var(--sun);stroke-width:8;stroke-linecap:round;stroke-linejoin:round}
+.left img{transform:rotate(-2.5deg)}.pair>img{transform:rotate(2deg)}
+main{padding-top:36px!important;padding-bottom:44px!important}
+section{border:3px solid var(--c);border-radius:16px;overflow:hidden;background:#fff;margin-bottom:30px}
+.bar{background:var(--c);color:#fff;padding:18px 20px;display:flex;flex-wrap:wrap;gap:14px 20px;align-items:center;justify-content:space-between}
+h2{font-weight:800;font-size:clamp(23px,4vw,30px);line-height:1.15;margin:0}
+.how{margin:0;padding:16px 20px 0;font-weight:700}
+.copy{font:700 17px Montserrat,system-ui,sans-serif;border:0;border-radius:999px;background:var(--sun);color:var(--ink);padding:13px 24px;min-height:50px;cursor:pointer}
+.copy:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.copy.ok{background:#fff}
+pre{margin:0;padding:14px 20px 20px;white-space:pre-wrap;overflow-wrap:anywhere;font:500 15px/1.6 Montserrat,system-ui,sans-serif}
+#p1{max-height:360px;overflow:auto}
+.toast{display:none;margin:0;padding:12px 20px 0;font-size:15px}
+.tips{border-color:var(--sun);background:#fff8dc;padding:22px 20px 8px;margin:0}
+.tips h2{margin:0 0 12px}.tips p{margin:0 0 14px}
+footer{background:var(--blue);padding:28px 20px}
+footer .logo{margin:0 auto}
+@media(max-width:1000px){.top{background:var(--blue) url(karakuli-shapka.svg) no-repeat 50% 0/390px auto}}
+@media(max-width:600px){.copy{width:100%}.pair{gap:12px}.pair img{border-width:5px}.wrap{padding:0 14px}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<svg class="logo" viewBox="36 60 730 122" role="img" aria-label="MultiplAI School"><path fill="#fff" d="M130 112h24v12h-24z"/><circle cx="86" cy="120" r="40" fill="#0068d6" stroke="#fff" stroke-width="12"/><circle cx="198" cy="120" r="40" fill="#7FE6EE" stroke="#fff" stroke-width="12"/><g font-family="Montserrat,sans-serif" font-weight="800"><text x="86" y="137" text-anchor="middle" font-size="48" fill="#fff">A</text><text x="198" y="137" text-anchor="middle" font-size="48" fill="#18163D">I</text><text x="290" y="128" font-size="70" fill="#fff">MULTIPL<tspan fill="#7FE6EE">AI</tspan></text><text x="293" y="168" font-size="22" letter-spacing="10" fill="#fff">SCHOOL</text></g></svg>
+<h1><b>Рисунок ребёнка <span>ожил</span></b></h1>
+<div class="pair"><div class="left"><svg class="arrow" viewBox="0 0 160 190" aria-hidden="true"><path d="M42 183C17 142 18 98 51 89 85 81 93 118 66 122 38 125 35 71 63 49 85 31 113 33 147 45M121 20C131 28 140 37 149 45 138 52 130 60 125 72"/></svg><img src="risunok.jpg" width="560" height="855" alt="Детский рисунок: девочка с двумя жёлтыми пучками, в красной юбке"></div><img src="kukla.jpg" width="760" height="1350" alt="Та же девочка, как живая: жёлтые пучки, большие чёрные глаза, красное платье"></div>
+</div></header>
+<main class="wrap">
+<section style="--c:var(--pink)"><div class="bar"><h2>Шаг 1. Промпт для&nbsp;картинки</h2><button class="copy" type="button" data-copy="p1">Скопировать промпт</button></div>
+<p class="how">Загрузите фото рисунка в нейросеть для картинок и вставьте:</p><p class="toast" id="toast-p1" role="status"></p><pre id="p1" tabindex="0">Оживи этот детский рисунок: сделай студийную фотографию человека, который на самом деле выглядит так, как его нарисовал ребёнок. Сразу создай картинку, ничего не уточняй.
+
+ГЛАВНОЕ ПРАВИЛО. Каждая линия рисунка — это настоящий контур тела. Представь, что рисунок стал объёмным и обтянулся живой кожей. Не заменяй нарисованные черты обычными человеческими.
+
+Повтори фигуру каждой черты буквально:
+— Нос: та же фигура, тот же размер, то же место. Треугольник с двумя точками становится треугольным носом с двумя ноздрями. Уголок или буква L становится носом, повёрнутым вбок, хотя лицо смотрит прямо. Дуги и петельки становятся мягким носом из таких же дуг и петелек.
+— Рот: та же длина, тот же изгиб, то же место. Улыбка до ушей остаётся до ушей, крошечный рот остаётся крошечным.
+— Глаза и брови: та же форма, размер, высота и расстояние между ними. Нарисованные ресницы и стрелки сохрани.
+— Голова, шея и волосы: тот же контур. Где на лице пусто, там просто гладкая кожа.
+
+Обычный аккуратный нос, правильные губы или красивое модельное лицо — это ошибка. Самую смешную черту рисунка сделай немного крупнее, но не меняй её форму.
+
+КОЖА И ВОЛОСЫ настоящие: поры, родинки, неровный румянец, выбившиеся волоски, живой влажный блеск глаз. Следов карандаша и фломастера нет.
+
+ОДЕЖДА из настоящей ткани, со швами и складками. Цвета, фасон и украшения с рисунка.
+
+Герой спокойно позирует с тем же выражением лица, что на рисунке, и не знает, что выглядит смешно.
+
+ФОН: однотонная стена сочного яркого цвета, который контрастирует с волосами и одеждой. Надписи с листа не переноси.
+
+Настоящая фотография, не 3D, не мультфильм, не кукла. Вертикальный кадр 9:16, портрет по грудь, голова с причёской целиком в кадре.</pre></section>
+<section style="--c:var(--teal)"><div class="bar"><h2>Шаг 2. Промпт для&nbsp;видео</h2><button class="copy" type="button" data-copy="p2">Скопировать промпт</button></div>
+<p class="how">Загрузите готовую картинку в нейросеть для видео и вставьте:</p><p class="toast" id="toast-p2" role="status"></p><pre id="p2">Оживи этого человека. Он настоящий, просто у него такая необычная внешность, и он к ней давно привык.
+
+Он смотрит на нас и ведёт себя как обычный живой человек: дышит, моргает, о чём-то думает. Выбери одно простое привычное движение, которое подходит его лицу и настроению: моргнуть, повернуть голову, немного наклонить её, отвести взгляд и вернуть его, едва заметно улыбнуться.
+
+Движения небольшие, спокойные и естественные, лицо и тело двигаются вместе, как в жизни. Без гримас, без позирования, без наигранных эмоций.
+
+Черты лица остаются такими же, как на картинке: та же форма, размер и место глаз, носа и рта. Если глаза закрыты, они остаются закрытыми.
+
+Он молчит. Камера и фон неподвижны, новых предметов нет.</pre></section>
+<section class="tips"><h2>Чтобы получилось интереснее</h2>
+<p><b>Хотите своё движение?</b> Замените список движений на одно: например, «она сдувает прядь со лба» или «она медленно открывает глаза и смотрит на нас». Мы для ролика делали именно так.</p>
+<p><b>Берите самые смешные и кривые рисунки.</b> Чем необычнее лицо, тем интереснее оно оживает.</p>
+<p><b>Не вышло с первого раза?</b> Попробуйте ещё раз: нейросети каждый раз рисуют по-разному.</p></section>
+</main>
+<footer><svg class="logo" viewBox="36 60 730 122" role="img" aria-label="MultiplAI School"><path fill="#fff" d="M130 112h24v12h-24z"/><circle cx="86" cy="120" r="40" fill="#0068d6" stroke="#fff" stroke-width="12"/><circle cx="198" cy="120" r="40" fill="#7FE6EE" stroke="#fff" stroke-width="12"/><g font-family="Montserrat,sans-serif" font-weight="800"><text x="86" y="137" text-anchor="middle" font-size="48" fill="#fff">A</text><text x="198" y="137" text-anchor="middle" font-size="48" fill="#18163D">I</text><text x="290" y="128" font-size="70" fill="#fff">MULTIPL<tspan fill="#7FE6EE">AI</tspan></text><text x="293" y="168" font-size="22" letter-spacing="10" fill="#fff">SCHOOL</text></g></svg></footer>
+<script>
+{
+const fallback=t=>{const a=document.createElement('textarea');a.value=t;a.setAttribute('readonly','');a.style.cssText='position:fixed;opacity:0';document.body.appendChild(a);a.select();let ok=false;try{ok=document.execCommand('copy')}catch(e){}a.remove();return ok};
+document.querySelectorAll('.copy').forEach(btn=>{
+ const src=document.getElementById(btn.dataset.copy),toast=document.getElementById('toast-'+btn.dataset.copy),label=btn.textContent;
+ btn.addEventListener('click',async()=>{
+  const t=src.textContent;let ok=false;
+  try{await navigator.clipboard.writeText(t);ok=true}catch(e){ok=fallback(t)}
+  if(ok){toast.style.display='none';btn.textContent='Скопировано ✓';btn.classList.add('ok');setTimeout(()=>{btn.textContent=label;btn.classList.remove('ok')},2200)}
+  else{const r=document.createRange();r.selectNodeContents(src);const s=getSelection();s.removeAllRanges();s.addRange(r);toast.textContent='Текст выделен, скопируйте его вручную.';toast.style.display='block'}
+ });
+});
+}
+</script>
+</body>
+</html>
